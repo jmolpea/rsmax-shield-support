@@ -1,8 +1,9 @@
 # RSMAX Shield: support and issues
 
-This repository is the public issue tracker of **RSMAX Shield** (`local_rsmaxshield`), a Moodle plugin by
-RSMAX Consulting S.L. (Pluginia) that finds fake and spam accounts early, alerts on login attacks and unusual
-activity, and proposes actions that a person approves.
+This repository is the public issue tracker of **RSMAX Shield: Cybersecurity Monitor and Advisor**
+(`local_rsmaxshield`), a Moodle plugin by RSMAX Consulting S.L. (Pluginia). It watches a Moodle site for spam and
+fake accounts, login attacks and unusual activity, explains what it finds and advises what to do; a person
+always decides.
 
 The source code is distributed with the plugin package; it is not kept in this repository.
 
