@@ -1,0 +1,39 @@
+name: Bug report
+description: Something does not work as the manual says.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include personal data of your users, passwords or API keys.
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin version
+      placeholder: 1.0.0-beta (2026121319)
+    validations:
+      required: true
+  - type: input
+    id: moodle
+    attributes:
+      label: Moodle version
+      placeholder: "4.5.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options: [PostgreSQL, MariaDB, MySQL, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw. Error messages and the page where they appear help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce

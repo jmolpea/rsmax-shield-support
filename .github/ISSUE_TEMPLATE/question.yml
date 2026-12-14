@@ -1,0 +1,18 @@
+name: Question
+description: How to configure or use the plugin.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: Check the configuration manual first, https://claude.ai/artifact/Ef1wQ2wGw9C6UeA1NTms2P. Do not include personal data, passwords or API keys.
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin and Moodle version
+      placeholder: 1.0.0-beta on Moodle 4.5
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

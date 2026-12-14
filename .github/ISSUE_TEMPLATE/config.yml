@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Configuration manual
+    url: https://claude.ai/artifact/Ef1wQ2wGw9C6UeA1NTms2P
+    about: Settings, rules, dashboard and troubleshooting.
+  - name: Report a security vulnerability (private)
+    url: https://github.com/jmolpea/rsmax-shield-support/security/advisories/new
+    about: Do not open a public issue for vulnerabilities.
